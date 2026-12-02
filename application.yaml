@@ -11,4 +11,4 @@ spring:
     cloud:
       config:
         label: main
-        profile: default
+        profile: dev
