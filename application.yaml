@@ -8,7 +8,7 @@ spring:
   config:
     import: "configserver:http://localhost:8881"
 
-    cloud:
-      config:
-        label: main
-        profile: dev
+  cloud:
+    config:
+      label: main
+      profile: dev
