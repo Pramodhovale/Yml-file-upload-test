@@ -1,2 +1,5 @@
 user:
   role: Software Developer
+
+welcome:
+  message: Welcome to Client Application
