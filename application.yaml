@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: client-application
+
+  profiles:
+    active: dev
+
+  config:
+    import: "configserver:http://localhost:8881"
+
+    cloud:
+      config:
+        label: main
+        profile: default
